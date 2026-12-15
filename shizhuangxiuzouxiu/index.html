@@ -1,0 +1,924 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>时装秀走秀_秀场走秀策划_时尚走秀活动</title>
+<meta name="description" content="暮序秀场专注时装秀走秀策划与执行，提供秀场走秀编导、模特走秀训练、舞美灯光设计与品牌发布会一站式服务，呈现每一季的时尚秀场。">
+<meta name="keywords" content="时装秀走秀,秀场走秀,时尚走秀,模特走秀,走秀策划">
+<meta name="author" content="暮序秀场">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="时装秀走秀_秀场走秀策划_时尚走秀活动">
+<meta property="og:description" content="暮序秀场专注时装秀走秀策划与执行，提供秀场走秀编导、模特走秀训练、舞美灯光设计与品牌发布会一站式服务。">
+<meta property="og:image" content="https://picsum.photos/seed/muxu-og/1200/630">
+<meta name="theme-color" content="#1f2a44">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "暮序秀场",
+  "url": "https://example.com/",
+  "logo": "https://example.com/logo.png",
+  "description": "时装秀走秀策划与执作品牌，专注秀场走秀编导、模特走秀、舞美灯光与品牌发布活动。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "上海",
+    "addressCountry": "CN"
+  },
+  "sameAs": ["https://example.com/weibo", "https://example.com/wechat"]
+}
+</script>
+<style>
+:root{
+  --ink:#1f2a44;
+  --ink-2:#2c3757;
+  --accent:#c0457b;
+  --accent-2:#e2739f;
+  --gold:#d7a44a;
+  --paper:#f4f5fa;
+  --paper-2:#ffffff;
+  --line:#dfe2ec;
+  --text:#2a3040;
+  --muted:#6a7288;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,42,68,.10);
+  --shadow-lg:0 18px 44px rgba(31,42,68,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:#f0cfe0;color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(31,42,68,.94);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:clamp(1.05rem,1.6vw,1.35rem);
+  font-weight:800;letter-spacing:.16em;color:#fff;
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo .mark{
+  width:.95em;height:.95em;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--accent),var(--gold),var(--accent-2),var(--accent));
+  box-shadow:0 0 0 3px rgba(255,255,255,.14);
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{margin-left:auto;display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  color:#e8ebf5;padding:.45rem .8rem;border-radius:999px;font-size:.96rem;
+  transition:background .25s,color .25s;
+  text-decoration:none;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff}
+.nav a.active{background:var(--accent);color:#fff}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  color:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.92rem;width:11.5rem;
+  transition:border-color .25s,background .25s;
+}
+.search-box input::placeholder{color:#c9cfdd}
+.search-box input:focus{background:rgba(255,255,255,.18);border-color:var(--accent-2);outline:none}
+.search-box button{
+  background:var(--gold);border:0;color:#26200f;font-weight:700;
+  border-radius:999px;padding:.42rem .95rem;cursor:pointer;font-size:.92rem;
+  transition:transform .2s,background .2s;
+}
+.search-box button:hover{transform:translateY(-1px);background:#e6b95e}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(31,42,68,.94) 12%,rgba(44,55,87,.86) 52%,rgba(192,69,123,.72) 100%),
+    url("https://picsum.photos/seed/runway17/1600/900") center/cover no-repeat;
+  padding:clamp(3rem,7vw,6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:40%;
+  background:linear-gradient(to top,rgba(31,42,68,.55),transparent);pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--gold);border-left:2px solid var(--gold);padding-left:.7rem;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.24;margin:0 0 1rem;letter-spacing:.02em;
+}
+.hero p{color:#dfe3ee;max-width:44rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+  padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .22s,box-shadow .22s,background .22s,color .22s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 26px rgba(192,69,123,.4)}
+.btn-primary:hover{background:#a93868;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1.4rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;letter-spacing:.1em;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.hero-card li{display:flex;justify-content:space-between;gap:1rem;font-size:.93rem;color:#e6e9f2;border-bottom:1px dashed rgba(255,255,255,.18);padding-bottom:.6rem}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card li b{color:var(--gold);font-weight:800}
+
+/* section base */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .eyebrow{color:var(--accent);border-color:var(--accent)}
+.section-head h2{
+  font-size:clamp(1.5rem,2.6vw,2.1rem);margin:.2rem 0 .7rem;color:var(--ink);line-height:1.3;
+}
+.section-head p{margin:0;color:var(--muted)}
+.alt{background:var(--paper-2)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.44rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--accent-2);color:var(--accent)}
+.chip.active{background:var(--ink);border-color:var(--ink);color:#fff}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:0 4px 14px rgba(31,42,68,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#f0cfe0}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8eaf2}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.card:hover .thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(31,42,68,.86);color:#fff;
+  font-size:.74rem;letter-spacing:.08em;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--ink);line-height:1.45}
+.card-body p{margin:0;color:var(--muted);font-size:.94rem}
+.meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:#8b93a6;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);flex-wrap:wrap}
+.meta .spacer{margin-left:auto}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#f5f6fb;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.3rem .7rem;font-size:.8rem;cursor:pointer;
+  transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--accent-2);color:var(--accent)}
+.icon-btn.liked{background:#fbe9f1;border-color:var(--accent-2);color:var(--accent)}
+.icon-btn.saved{background:#fdf5e4;border-color:var(--gold);color:#8a6413}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;margin:.9rem 0 0;color:var(--muted)}
+.split li{margin-bottom:.45rem}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--accent);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:transform .25s,box-shadow .25s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#e7e9f2;display:block;margin-bottom:.4rem;letter-spacing:.05em;
+}
+.step h3{margin:0 0 .5rem;font-size:1.02rem;color:var(--ink)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* author banner */
+.banner{
+  background:linear-gradient(120deg,var(--ink),var(--ink-2) 62%,#4a3050);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.5fr 1fr;gap:1.8rem;align-items:center;box-shadow:var(--shadow-lg);
+}
+.banner h2{margin:.2rem 0 .8rem;font-size:clamp(1.35rem,2.4vw,1.85rem);color:#fff}
+.banner p{color:#d8dcea;margin:0 0 1.2rem}
+.banner .stat-box{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.banner .stat-box div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem;text-align:center}
+.banner .stat-box b{display:block;font-size:1.35rem;color:var(--gold)}
+.banner .stat-box span{font-size:.82rem;color:#cfd5e6}
+
+/* FAQ */
+.faq{display:grid;gap:.8rem;max-width:62rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--accent)}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* newsletter / contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:0 4px 14px rgba(31,42,68,.05)}
+.panel h3{margin:0 0 .7rem;color:var(--ink);font-size:1.08rem}
+.field{margin-bottom:.9rem}
+.field label{display:block;font-size:.86rem;color:var(--muted);margin-bottom:.3rem}
+.field input,.field select,.field textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.62rem .8rem;
+  font:inherit;font-size:.95rem;color:var(--text);background:#fbfbfe;transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(226,115,159,.16);outline:none}
+.form-note{font-size:.82rem;color:#8b93a6}
+.msg{display:none;margin-top:.7rem;padding:.6rem .85rem;border-radius:10px;font-size:.9rem}
+.msg.ok{display:block;background:#e8f6ee;color:#1c6b41;border:1px solid #b8e3c9}
+
+/* footer */
+.site-footer{background:var(--ink);color:#c8cedd;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;letter-spacing:.06em}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.site-footer a{color:#c8cedd;text-decoration:none}
+.site-footer a:hover,.site-footer a:focus-visible{color:var(--gold);text-decoration:underline}
+.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#98a1b6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast, modal, top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:all .3s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(20,26,42,.6);display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:130;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+  max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--ink)}
+.modal-box p{margin:0 0 .9rem;color:var(--muted);font-size:.94rem}
+.modal-close{float:right;border:0;background:#f1f2f8;border-radius:50%;width:2rem;height:2rem;cursor:pointer;color:var(--ink-2);font-size:1rem}
+.modal-close:hover{background:#e6e8f2}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--accent);color:#fff;border:0;cursor:pointer;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;transform:translateY(1rem);pointer-events:none;transition:all .3s;z-index:110;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:#a93868}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .banner{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    display:none;width:100%;margin-left:0;padding:.6rem 0 .8rem;flex-direction:column;
+    align-items:stretch;border-top:1px solid rgba(255,255,255,.12);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem}
+  .search-box{width:100%}
+  .search-box input{width:100%;flex:1}
+  .grid-3,.grid-2,.split,.contact-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暮序秀场 首页"><span class="mark" aria-hidden="true"></span>暮序秀场</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#events" class="active">秀场案例</a>
+      <a href="#plan">走秀策划</a>
+      <a href="#training">模特训练</a>
+      <a href="#stage">舞美灯光</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+    <div class="search-box" role="search">
+      <input id="searchInput" type="search" placeholder="搜索秀场案例" aria-label="搜索秀场案例">
+      <button id="searchBtn" type="button">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Season 2027 · Runway</span>
+        <h1>时装秀走秀，把品牌态度走成一条街</h1>
+        <p>暮序秀场是一支专注时装秀走秀的策划与执行团队。从主题概念、模特走秀编排、音乐节拍设计到舞美灯光落地，我们把每一场秀场走秀拆解为可执行的时间线，让模特走秀的每一步都服务于品牌叙事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#events">查看秀场案例</a>
+          <a class="btn btn-ghost" href="#contact">预约走秀策划</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="走秀关键数据">
+        <h2>本季秀场走秀数据</h2>
+        <ul>
+          <li><span>落地时装秀场</span><b>186 场</b></li>
+          <li><span>合作走秀模特</span><b>420+ 位</b></li>
+          <li><span>平均走秀编排时长</span><b>6 周</b></li>
+          <li><span>秀场直播观看</span><b>2800 万+</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Runway Cases</span>
+        <h2>代表性秀场走秀案例</h2>
+        <p>以下为近年时装秀走秀项目的精选记录，涵盖品牌发布会、季度订货秀与城市快闪走秀活动。可使用标签筛选快速定位你关心的走秀类型。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="案例标签筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="brand" type="button">品牌发布</button>
+        <button class="chip" data-filter="order" type="button">订货走秀</button>
+        <button class="chip" data-filter="city" type="button">城市快闪</button>
+        <button class="chip" data-filter="charity" type="button">公益大秀</button>
+      </div>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="card" data-cat="brand">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a1/720/450" alt="暮序秀场为秋冬成衣品牌打造的长廊式时装秀走秀现场" loading="lazy">
+            <span class="tag">品牌发布</span>
+          </div>
+          <div class="card-body">
+            <h3>长廊式时装秀走秀：秋冬成衣系列发布</h3>
+            <p>以 42 米单向长廊跑道替代传统 T 台，模特走秀节奏与现场鼓点逐拍对齐，观众沿两侧形成沉浸式观看带。</p>
+            <div class="meta">
+              <span>2026 · 上海</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="order">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a2/720/450" alt="季度订货会秀场走秀中模特展示针织系列的走秀画面" loading="lazy">
+            <span class="tag">订货走秀</span>
+          </div>
+          <div class="card-body">
+            <h3>订货会秀场走秀：针织系列高效呈现</h3>
+            <p>以三组循环走秀路线提升款式曝光效率，模特走秀组次与买手视线高度匹配，单款平均展示时长提升至 9 秒。</p>
+            <div class="meta">
+              <span>2026 · 杭州</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a3/720/450" alt="城市广场快闪时装秀走秀中模特穿行于建筑之间的现场" loading="lazy">
+            <span class="tag">城市快闪</span>
+          </div>
+          <div class="card-body">
+            <h3>城市快闪走秀：把 T 台搬进街角</h3>
+            <p>在人流高峰时段完成 18 分钟快闪走秀，模特走秀路线串联三个打卡点，现场拍摄与直播同步输出品牌内容。</p>
+            <div class="meta">
+              <span>2025 · 成都</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">152</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="charity">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a4/720/450" alt="公益时装秀走秀现场模特与捐赠主题装置合影" loading="lazy">
+            <span class="tag">公益大秀</span>
+          </div>
+          <div class="card-body">
+            <h3>公益主题大秀：让走秀成为一次表达</h3>
+            <p>联合公益装置团队，将旧衣再造服饰搬上秀场，模特走秀采用慢节奏编排，强化面料故事与可持续理念的传递。</p>
+            <div class="meta">
+              <span>2025 · 北京</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="brand">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a5/720/450" alt="镜面装置时装秀走秀中模特立于环形跑道中央" loading="lazy">
+            <span class="tag">品牌发布</span>
+          </div>
+          <div class="card-body">
+            <h3>环形镜面走秀：高定系列的空间叙事</h3>
+            <p>以环形跑道配合镜面装置形成反复折射，模特走秀采用交错出场方式，让同一件高定在不同角度持续被看见。</p>
+            <div class="meta">
+              <span>2025 · 深圳</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">203</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="order">
+          <div class="thumb">
+            <img src="https://picsum.photos/seed/runway-a6/720/450" alt="小型秀场走秀中模特沿直线跑道展示女装新款" loading="lazy">
+            <span class="tag">订货走秀</span>
+          </div>
+          <div class="card-body">
+            <h3>小型秀场走秀：紧凑空间的节奏解法</h3>
+            <p>针对 120 人小型秀场，采用折返式走秀路线与双主持画外音，解决空间不足与模特走秀展示不完整的矛盾。</p>
+            <div class="meta">
+              <span>2025 · 广州</span>
+              <span class="spacer"></span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="like-count">61</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" class="form-note" style="display:none;margin-top:1.2rem">没有找到匹配的秀场走秀案例，试试「品牌发布」或清空筛选。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="plan">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="eyebrow">Show Planning</span>
+            <h2>一场时装秀走秀是怎么被策划出来的</h2>
+            <p>走秀不是把模特请上台这么简单。从主题提炼到走秀时间轴，再到每个模特走秀的出场顺序，时装秀走秀的每 15 秒都需要提前预演。</p>
+          </div>
+          <p>我们通常在项目启动后的第一周完成概念对齐：品牌希望观众记住什么颜色、什么材质、什么情绪。概念确定后，模特走秀的编排逻辑随之展开——是单人依次出场，还是双人交错走秀；是强调速度感的快节奏走秀，还是让面料充分展开的慢节奏走秀。</p>
+          <ul>
+            <li>走秀动线设计：跑道长度、转折点、观众视线高度同步测算。</li>
+            <li>节拍表：把每个模特走秀的出场与回场精确到秒。</li>
+            <li>席位与镜头：嘉宾席位置与摄影机位共同决定走秀最佳观看角度。</li>
+            <li>应急预案：模特走秀超时、设备故障与突发天气的替代方案。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://picsum.photos/seed/runway-plan/900/620" alt="秀场走秀策划会议中团队讨论模特走秀动线与时间轴" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>186</b><span>已完成时装秀走秀项目</span></div>
+        <div class="stat"><b>420+</b><span>走秀模特资源库</span></div>
+        <div class="stat"><b>92%</b><span>品牌客户复约定制走秀</span></div>
+        <div class="stat"><b>6 周</b><span>标准走秀流程周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="training">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Model Training</span>
+        <h2>模特走秀训练：让每一步都稳定可复制</h2>
+        <p>秀场走秀对模特的要求不止于好看。稳定的台步节奏、精准的转身角度与眼神落点，都需要系统训练。我们提供针对走秀项目的短期特训与长期养成两类课程。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/runway-t1/720/450" alt="模特走秀训练中教练指导台步节奏与重心控制" loading="lazy"></div>
+          <div class="card-body">
+            <h3>台步与重心控制</h3>
+            <p>从脚掌落地顺序入手，解决走秀时重心不稳与步幅不一致的问题，让模特走秀在不同鞋型下都能保持一致节奏。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/runway-t2/720/450" alt="走秀模特在训练厅练习转身与停顿造型" loading="lazy"></div>
+          <div class="card-body">
+            <h3>转身与定格造型</h3>
+            <p>针对 T 台折返点设计三种转身方案，配合服装廓形选择定格角度，避免走秀转身时出现衣摆缠绕或遮挡。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://picsum.photos/seed/runway-t3/720/450" alt="模特在灯光下进行走秀表情管理与镜头感训练" loading="lazy"></div>
+          <div class="card-body">
+            <h3>表情管理与镜头感</h3>
+            <p>结合直播机位模拟训练，帮助模特走秀时兼顾镜头与现场观众，保持表情稳定而不僵硬。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="stage">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Stage &amp; Light</span>
+        <h2>舞美灯光与秀场走秀的互相成就</h2>
+        <p>走秀的视觉记忆往往由灯光写就。跑道光斑的宽度、色温的变化、追光的跟随速度，都会直接影响观众对服装的感知。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>主题深化</h3>
+          <p>与品牌创意团队共同确定秀场走秀的视觉关键词，输出概念板与色彩脚本。</p>
+        </div>
+        <div class="step">
+          <h3>空间与跑道</h3>
+          <p>依据场地净高、柱距与荷载条件，确定时装秀走秀的跑道形态与观众动线。</p>
+        </div>
+        <div class="step">
+          <h3>灯光编程</h3>
+          <p>为不同段落设计面光与侧逆光组合，让模特走秀时的面料纹理清晰可见。</p>
+        </div>
+        <div class="step">
+          <h3>联排与校验</h3>
+          <p>完整带妆联排至少两轮，逐段校验走秀节奏、音乐与灯光 cue 点。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="banner">
+        <div>
+          <span class="eyebrow" style="color:var(--gold);border-color:var(--gold)">Our Team</span>
+          <h2>幕后团队：让每场走秀都可被复盘</h2>
+          <p>团队由秀场编导、模特经纪、舞美设计与现场执行四组人员构成。我们为每一场时装秀走秀建立完整的执行文档，包含走秀流程表、模特走秀名单、灯光 cue 表与复盘记录，方便品牌在下一季持续优化。</p>
+          <button class="btn btn-primary" id="teamBtn" type="button">查看团队档案</button>
+        </div>
+        <div class="stat-box">
+          <div><b>14</b><span>年秀场执行经验</span></div>
+          <div><b>38</b><span>常驻编导与执行</span></div>
+          <div><b>12</b><span>城市现场服务</span></div>
+          <div><b>6</b><span>合作舞美工作室</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于时装秀走秀的常见问答</h2>
+        <p>这里汇总了品牌方在策划走秀活动时最常提出的问题，点击可展开查看详细回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一场时装秀走秀通常需要多长准备周期？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标准时装秀走秀项目建议预留 6 至 8 周。前两周用于主题与走秀动线确认，中间三周进行模特走秀选拔与排练，最后两周完成舞台搭建、灯光编程与两次带妆联排。若为快闪式走秀活动，可压缩至 3 周。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">走秀模特如何选拔与匹配品牌风格？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们会先依据服装廓形、目标客群与走秀节奏筛选模特气质类型，再通过台步测试与镜前试装进行二次确认。模特走秀的尺码匹配同样重要，通常需要提前完成三套备选尺码的试穿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小型场地能否支撑完整走秀流程？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。小型秀场走秀的关键在于路线设计。我们会在有限的净宽中采用折返式或环形动线，并通过看台高度差保证后排观众的视线，同时调整模特走秀的回场路径以避免拥堵。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">秀场走秀的直播与内容产出如何配合？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>直播机位会在前期与走秀动线一并设计，确保模特走秀在关键停顿时落在主机位画面内。我们会同步输出竖版短视频切片与高精度走秀照片，供品牌在活动结束后延续传播。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>预约你的下一场秀场走秀</h2>
+        <p>留下项目基本信息，我们将在两个工作日内回复初步走秀策划建议与预算区间。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="panel">
+          <h3>合作咨询表单</h3>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="cName">品牌或机构名称</label>
+              <input id="cName" name="cName" type="text" placeholder="例如：暮序女装" required>
+            </div>
+            <div class="field">
+              <label for="cType">走秀类型</label>
+              <select id="cType" name="cType">
+                <option value="品牌发布">品牌发布走秀</option>
+                <option value="订货走秀">订货会走秀</option>
+                <option value="城市快闪">城市快闪走秀</option>
+                <option value="公益大秀">公益主题大秀</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cMail">联系邮箱</label>
+              <input id="cMail" name="cMail" type="email" placeholder="name@example.com" required>
+            </div>
+            <div class="field">
+              <label for="cMsg">项目简述</label>
+              <textarea id="cMsg" name="cMsg" rows="3" placeholder="场地、时间与期望的走秀氛围…"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+            <p class="form-note">提交即为同意我们通过邮箱联系你的走秀项目。</p>
+            <div class="msg" id="formOk" role="status">感谢提交，我们已收到你的时装秀走秀咨询，将在两个工作日内回复。</div>
+          </form>
+        </div>
+        <div class="panel">
+          <h3>联系方式与现场说明</h3>
+          <p>邮箱：hello@example.com<br>合作电话：021-0000 0000<br>办公地址：上海市静安区秀场创意园 3 号楼</p>
+          <h3 style="margin-top:1.2rem">现场执行提示</h3>
+          <p>大型走秀项目建议提前完成场地勘测；室内秀场需确认空调与新风承载；户外秀场需预留雨备方案与电力备份。我们会在勘测后一周内提交走秀可行性与风险清单。</p>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="color:var(--ink);border-color:var(--line);background:#f5f6fb">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>暮序秀场</h4>
+        <p style="font-size:.9rem;margin:0">专注时装秀走秀策划与执行的秀场服务品牌，为服装品牌与活动方提供从概念到落地的走秀整体方案。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <ul>
+          <li><a href="#plan">秀场走秀策划</a></li>
+          <li><a href="#training">模特走秀训练</a></li>
+          <li><a href="#stage">舞美灯光设计</a></li>
+          <li><a href="#events">城市快闪走秀</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#events">秀场案例</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作咨询</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#contact">微信公众号</a></li>
+          <li><a href="#contact">视频号</a></li>
+          <li><a href="#contact">小红书</a></li>
+          <li><a href="#contact">加入走秀模特库</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 暮序秀场 · 时装秀走秀服务</span>
+      <span>沪ICP备00000000号</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="teamModal" role="dialog" aria-modal="true" aria-labelledby="teamTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="teamModal" aria-label="关闭">×</button>
+    <h3 id="teamTitle">团队档案</h3>
+    <p>暮序秀场由视听导演林知远创立，核心成员来自时装周制作与当代舞剧舞台团队。团队长期从事时装秀走秀的整体编排，擅长把走秀节奏与音乐结构做严格对应。</p>
+    <p>秀场编导组负责主题深化与走秀流程表；模特组负责走秀选拔、试装与排练；舞美组负责跑道形态与灯光编程；执行组负责现场调度与安全预案。四组在同一份执行文档上协同推进，确保每一场走秀可被复盘。</p>
+    <button class="btn btn-primary" type="button" data-close="teamModal">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#caseGrid .card');
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按「' + kw + '」筛选秀场走秀案例'); }
+    else { showToast('请输入想查找的走秀关键词'); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为这场走秀点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已收藏该秀场走秀案例' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 团队弹窗 */
+  var teamModal = document.getElementById('teamModal');
+  document.getElementById('teamBtn').addEventListener('click', function(){
+    teamModal.classList.add('open');
+  });
+  teamModal.addEventListener('click', function(e){
+    if(e.target === teamModal || e.target.hasAttribute('data-close')){
+      teamModal.classList.remove('open');
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ teamModal.classList.remove('open'); }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可分享给同事查看秀场走秀方案');
+      }).catch(function(){ fallbackCopy(url); });
+    } else { fallbackCopy(url); }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 表单 */
+  var form = document.getElementById('contactForm');
+  var ok = document.getElementById('formOk');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName');
+    var mail = document.getElementById('cMail');
+    if(!name.value.trim() || !mail.value.trim() || mail.value.indexOf('@') < 0){
+      showToast('请完整填写品牌名称与有效的联系邮箱');
+      name.focus();
+      return;
+    }
+    ok.style.display = 'block';
+    showToast('咨询已提交，请留意邮箱回复');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 导航高亮随滚动 */
+  var sections = ['events','plan','training','stage','faq','contact'];
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = '';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = id; }
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
